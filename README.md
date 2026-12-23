@@ -8,7 +8,7 @@ Um plugin para o Claude que organiza o marketing do seu escritório de advocacia
 
 É o material do curso **Time de agentes de marketing para escritórios**, da [Touch Academy](https://academy.touchworks.com.br).
 
-### [⬇ Baixar o touch-agentes.zip](https://github.com/Touchworks-Consulting/touch-agentes/releases/latest/download/touch-agentes.zip)
+### [⬇ Baixar o touch-agentes.zip](https://github.com/Touchworks-Consulting/touch-agentes/raw/main/touch-agentes.zip)
 
 Use este link, e não o botão verde **Code**. Ele traz sempre a versão mais nova, no formato que o Claude aceita.
 
@@ -32,7 +32,7 @@ Use este link, e não o botão verde **Code**. Ele traz sempre a versão mais no
 
 **No Claude Cowork**
 
-1. Baixe o [touch-agentes.zip](https://github.com/Touchworks-Consulting/touch-agentes/releases/latest/download/touch-agentes.zip). Não descompacte.
+1. Baixe o [touch-agentes.zip](https://github.com/Touchworks-Consulting/touch-agentes/raw/main/touch-agentes.zip). Não descompacte.
 2. Abra a [página de plugins do Claude](https://claude.ai/customize/plugins), escolha **Add**, depois **Upload plugin**, e selecione o arquivo.
 3. Ligue os conectores que for usar: Meta Ads, Google Drive, Canva, Higgsfield e o seu CRM. O plugin não pede senha nem chave.
 4. Comece uma tarefa nova, escolha a pasta do negócio e escreva `/touch-agentes:posicionamento-escritorio`. O Claude faz as perguntas e escreve a ficha.

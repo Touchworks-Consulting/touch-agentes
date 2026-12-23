@@ -1,0 +1,13 @@
+{
+  "ciclo": "AAAA-MM-DD",
+  "etapa": "pauta",
+  "passos": [
+    { "etapa": "pauta", "quem": "advogado", "situacao": "aberta", "data": "" }
+  ],
+  "aprovacoes": {
+    "roteiros": { "aprovados": [], "recusados": [], "por": "", "data": "" },
+    "videos": { "aprovados": [], "recusados": [], "por": "", "data": "" },
+    "campanha": { "aprovada": false, "verba_diaria": null, "por": "", "data": "" }
+  },
+  "rodadas_de_ajuste": 0
+}

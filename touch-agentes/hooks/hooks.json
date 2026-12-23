@@ -1,0 +1,13 @@
+{
+  "description": "Impede que o time publique anúncios ou mude verba sem o advogado",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*__ads_(activate_entity|update_entity|apply_recommendation|boost_ig_post|duplicate_entity)",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/trava-publicacao.sh\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

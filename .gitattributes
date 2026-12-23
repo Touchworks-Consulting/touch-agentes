@@ -1,0 +1,2 @@
+# Mantém a trava funcionando em cópias feitas no Windows
+*.sh text eol=lf
